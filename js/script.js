@@ -17,7 +17,7 @@ document.querySelectorAll('.nav-links a').forEach(link => {
 
 // ─── SMOOTH SCROLL ───
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-  anchor.addEventListener('click', function(e) {
+  anchor.addEventListener('click', function (e) {
     e.preventDefault();
     const target = document.querySelector(this.getAttribute('href'));
     if (target) { target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
@@ -74,6 +74,7 @@ document.querySelectorAll('.accordion-header').forEach(btn => {
 // ─── VIDEO MODAL ───
 const videos = [
   { id: 'dQw4w9WgXcQ', title: 'Cara Mengatasi Kecanduan Gadget', cat: 'Kecanduan Digital', dur: '12:34' },
+  { id: 'dDG3gxB-FaA', title: 'Video Edukasi MindRecovery', cat: 'Kecanduan Digital', dur: '10:15' },
   { id: '3JZ_D3ELwOQ', title: 'Teknik Relaksasi untuk Mengurangi Stres', cat: 'Self Healing', dur: '08:20' },
   { id: 'aXItOY0sLRY', title: 'Memahami dan Mengelola Kecemasan', cat: 'Psikologi', dur: '15:45' },
   { id: 'inpok4MKVLM', title: 'Motivasi Harian untuk Kesehatan Mental', cat: 'Motivasi', dur: '07:12' },
